@@ -17,3 +17,5 @@ public class UseCase1PalindromeCheckerApp {
         System.out.println("Application started successfully.");
     }
 }
+}
+}
